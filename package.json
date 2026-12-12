@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "agents": "latest",
-    "@modelcontextprotocol/server": "2.3.1",
+    "@modelcontextprotocol/server": "2.4.0",
     "zod": "latest"
   },
   "devDependencies": {
